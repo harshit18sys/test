@@ -1,0 +1,5 @@
+friends = list(("Alice", "Bob", "Charlie"))      
+print(friends)
+friends.sort() 
+int("10")
+print(friends)
